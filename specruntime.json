@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/dukewilliamsx/specruntime/releases/download/v0.1.0/specruntime_windows_amd64.zip",
+            "bin": [
+                "specruntime.exe"
+            ],
+            "hash": "1b3ad6fbde5110dd3cbf1eeeabd0a79ca6d1062c4bbeb47cb06055c9e43af7de"
+        },
+        "arm64": {
+            "url": "https://github.com/dukewilliamsx/specruntime/releases/download/v0.1.0/specruntime_windows_arm64.zip",
+            "bin": [
+                "specruntime.exe"
+            ],
+            "hash": "6266da664a3b38107b10f4c9a0af0e5471910b33241042a3a9cb9c83c69a1105"
+        }
+    },
+    "homepage": "https://github.com/dukewilliamsx/specruntime",
+    "license": "Proprietary",
+    "description": "Stateful OpenAPI mock server in a single binary"
+}
