@@ -1,19 +1,19 @@
 {
-    "version": "0.1.0",
+    "version": "1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dukewilliamsx/specruntime/releases/download/v0.1.0/specruntime_windows_amd64.zip",
+            "url": "https://github.com/dukewilliamsx/specruntime/releases/download/v1.0.0/specruntime_windows_amd64.zip",
             "bin": [
                 "specruntime.exe"
             ],
-            "hash": "1b3ad6fbde5110dd3cbf1eeeabd0a79ca6d1062c4bbeb47cb06055c9e43af7de"
+            "hash": "8c0709856c25e43977ce83ffee5045ca5339d9404d135930c0d8ae7dea1ab098"
         },
         "arm64": {
-            "url": "https://github.com/dukewilliamsx/specruntime/releases/download/v0.1.0/specruntime_windows_arm64.zip",
+            "url": "https://github.com/dukewilliamsx/specruntime/releases/download/v1.0.0/specruntime_windows_arm64.zip",
             "bin": [
                 "specruntime.exe"
             ],
-            "hash": "6266da664a3b38107b10f4c9a0af0e5471910b33241042a3a9cb9c83c69a1105"
+            "hash": "17cccbffe86ae671ff5799703ec998e533281e9dd0e08ad787087b9d8d9050c3"
         }
     },
     "homepage": "https://github.com/dukewilliamsx/specruntime",
